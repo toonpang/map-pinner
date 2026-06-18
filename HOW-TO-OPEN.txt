@@ -1,0 +1,16 @@
+Map Pinner — how to open
+
+1. Double-click "index.html". It opens in your web browser.
+   (If asked which app, choose Chrome, Edge, or Safari.)
+
+2. Click anywhere on the map to add a pin. Give it a title, description,
+   a color, and photos, then click Save.
+
+3. Click a pin any time to see or change it.
+
+Your pins are saved automatically on this computer.
+
+IMPORTANT — keep a backup:
+- Click "Backup" now and then to save everything to one file.
+- To move to another computer (or after clearing your browser),
+  click "Restore" and choose your backup file.
